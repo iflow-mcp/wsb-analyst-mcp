@@ -1,5 +1,5 @@
 [project]
-name = "wsb-analyst"
+name = "iflow-mcp_wsb-analyst"
 version = "0.1.1"
 description = "An MCP server providing tools to analyze WallStreetBets (WSB) discussions."
 readme = "README.md"
